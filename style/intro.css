@@ -1,0 +1,45 @@
+#primary{
+    background-image: url(../assets/images/Background_Intro.png);
+    background-attachment: fixed;
+    background-size: 100%;
+    #CaratDoubleDown{
+        display: flex;
+        justify-content: center;
+        margin-bottom: 57px;
+    }
+}
+#intro{
+    padding: 120px 163px 94px;
+}
+.text{
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    align-items: center;
+    text-align: center;
+    span{
+        color: var(--red);
+    }
+    .subtitle{
+        margin-top: 54px;
+    }
+    h1{
+        margin-bottom: 20px;
+    }
+}
+#tag {
+    
+    margin-top: 80px;
+    display: grid;
+    gap: 16px;
+    div{
+        padding: 8px 16px;
+        background-color: var(--gray-400);
+        border-radius: 30px;
+        text-align: center;
+        gap: 8px;
+        img{
+            vertical-align: middle;
+        }
+    }
+}
