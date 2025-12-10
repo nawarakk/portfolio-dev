@@ -26,6 +26,12 @@
             max-width: 306px;
             border-radius: 10px
         }
+        
+    }
+    .project-card:hover{
+        outline: 1.5px solid var(--gray-300);
+        
+        
     }
     h3{
         padding-top: 20px;
