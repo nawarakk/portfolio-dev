@@ -1,11 +1,9 @@
 #primary{
     background-image: url(../assets/images/Background_Intro.png);
-    background-attachment: fixed;
     background-size: 100%;
     #CaratDoubleDown{
         display: flex;
         justify-content: center;
-        margin-bottom: 57px;
     }
 }
 #intro{

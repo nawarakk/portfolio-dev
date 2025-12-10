@@ -57,7 +57,7 @@ h3{
 }
 
 .subtitle{
-    font: var(--font-family-sub);
+    font: var(--text-sub);
     color: var(--gray-200);
 }
 .text-sm{

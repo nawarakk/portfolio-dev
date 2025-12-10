@@ -1,0 +1,37 @@
+#projects{
+    padding-bottom: 144px;
+    article{
+        grid-template-columns: repeat(3, 330px);
+        grid-template-rows: repeat(2, 280px);
+        gap: 24px;
+        justify-content: center;
+    }
+    
+    .subtitle{
+        color: var(--red);
+        
+    }
+    header{
+        justify-content: center;
+        text-align: center;
+        gap: 8px;
+        margin-block: 72px 56px;
+    }
+    .project-card{
+        max-width: 330px;
+        background-color: var(--gray-400);
+        border-radius: 14px;
+        padding: 12px;
+        img{
+            max-width: 306px;
+            border-radius: 10px
+        }
+    }
+    h3{
+        padding-top: 20px;
+    }
+    p{
+        padding-bottom: 17px;
+        padding-top: 8px;
+    }
+}
