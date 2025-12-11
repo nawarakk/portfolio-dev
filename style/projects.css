@@ -30,8 +30,6 @@
     }
     .project-card:hover{
         outline: 1.5px solid var(--gray-300);
-        
-        
     }
     h3{
         padding-top: 20px;

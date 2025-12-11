@@ -24,6 +24,9 @@
             align-items: center;
             gap: 12px;
         }
+        p{
+            font-weight: 500;
+        }
         .ceta{
             background: url(../assets/icon/ArrowUpRight.svg);
             background-repeat: no-repeat;
@@ -66,5 +69,31 @@
         background-position: center;
         width: 28px;
         height: 28px;
+    }
+
+    /*hover*/
+
+    div:hover{
+        border: 1.5px solid var(--blue);
+        p{
+            color: var(--blue);
+        }
+
+        #icon-linkedin{
+            background: url(../assets/icon/LinkedinLogoHover.svg);
+        }
+        #icon-instagram{
+            background: url(../assets/icon/InstagramLogoHover.svg);
+        }
+        #icon-github{
+           background: url(../assets/icon/GithubLogoHover.svg);
+        }
+        #icon-email{
+            background: url(../assets/icon/EmailLogoHover.svg);
+        }
+
+        .ceta{
+            background: url(../assets/icon/ArrowUpRight\ Hover.svg);
+        }
     }
 }
